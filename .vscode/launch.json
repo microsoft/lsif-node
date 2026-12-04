@@ -8,7 +8,7 @@
 			"request": "launch",
 			"type": "node",
 			"name": "test:lsif",
-			"program": "${workspaceRoot}/node_modules/mocha/bin/_mocha",
+			"program": "${workspaceRoot}/node_modules/mocha/bin/mocha.js",
 			"stopOnEntry": false,
 			"args": [
 				"--timeout", "999999",
